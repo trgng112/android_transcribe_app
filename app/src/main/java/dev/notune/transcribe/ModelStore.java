@@ -26,11 +26,11 @@ public final class ModelStore {
     /** Engine status when there is nothing to load (NO_MODEL_STATUS in src/engine.rs). */
     public static final String NO_MODEL_STATUS = "Error: no speech model installed";
 
-    /** The bundled model, offered as the first download when it isn't bundled. */
-    public static final String RECOMMENDED_NAME = "Parakeet TDT 0.6B v3";
-    public static final String RECOMMENDED_SIZE = "485 MB";
+    /** The recommended model, offered as the first download when none is bundled. */
+    public static final String RECOMMENDED_NAME = "Cohere Transcribe 2 Nano (Q4_K_M)";
+    public static final String RECOMMENDED_SIZE = "335 MB";
     public static final String RECOMMENDED_URL =
-            "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/main/parakeet-tdt-0.6b-v3-Q4_K_M.gguf";
+            "https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf/resolve/main/cohere-transcribe-2.0-nano-Q4_K_M.gguf";
 
     private static Boolean builtin;
 

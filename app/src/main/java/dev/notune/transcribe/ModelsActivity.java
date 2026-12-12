@@ -80,6 +80,10 @@ public class ModelsActivity extends AppCompatActivity {
     }
 
     private static final ModelLink[] MODEL_LINKS = {
+            new ModelLink("Cohere Transcribe 2 Nano (Q8_0)", R.string.model_desc_cohere_nano_q8, "528 MB",
+                    "https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf/resolve/main/cohere-transcribe-2.0-nano-Q8_0.gguf"),
+            new ModelLink("Parakeet TDT 0.6B v3 (Q4_K_M)", R.string.model_desc_parakeet_v3_q4, "485 MB",
+                    "https://huggingface.co/handy-computer/parakeet-tdt-0.6b-v3-gguf/resolve/main/parakeet-tdt-0.6b-v3-Q4_K_M.gguf"),
             new ModelLink("Parakeet TDT 110M", R.string.model_desc_parakeet110m, "135 MB",
                     "https://huggingface.co/handy-computer/parakeet-tdt_ctc-110m-gguf/resolve/main/parakeet-tdt_ctc-110m-Q8_0.gguf"),
             new ModelLink("SenseVoice Small", R.string.model_desc_sensevoice, "241 MB",
@@ -159,7 +163,7 @@ public class ModelsActivity extends AppCompatActivity {
             "et-EE", "fi-FI", "fr-FR", "de-DE", "el-GR", "hu-HU", "it-IT",
             "lv-LV", "lt-LT", "mt-MT", "pl-PL", "pt-PT", "pt-BR", "ro-RO",
             "ru-RU", "sk-SK", "sl-SI", "es-ES", "sv-SE", "uk-UA",
-            "ar-SA", "zh-CN", "hi-IN", "ja-JP", "ko-KR", "tr-TR",
+            "ar-SA", "zh-CN", "hi-IN", "ja-JP", "ko-KR", "tr-TR", "vi-VN",
     };
 
     private void setupLanguageSpinner() {
